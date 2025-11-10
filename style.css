@@ -16,6 +16,10 @@
 
 .header {
   width: 1366px;
+  height: 400px;  
+}
+.her{
+  height: 800px;
   background: linear-gradient(#fff, #fff, #fff, #fff, #98c3e8);
 }
 
@@ -222,13 +226,14 @@ footer{
 .ftr{
   margin-top: 96px;
   margin-left: 213px;
-  color: #fff;
+  color: #64780b;
 }
 
 .foter-text{
   width: 940px;
   height: 256px;
-  margin-left: 213px;
+  /* margin-left: 213px; */
+  padding-left: 213px;
   margin-top: 123px;
   display: grid;
   grid-template-columns: repeat(4, 235px);
@@ -303,6 +308,51 @@ footer{
   margin-top: 40px;
   color: #a2a2a2;
 }
+
+.footer_box {
+  width: 790px;
+  height: 210px;
+  display: flex;
+  justify-content: space-between;
+  margin-left: 180px;
+  
+}
+
+.heading_four{
+  font-size: 20px;
+  color: #fff;
+}
+
+.box_one,
+.box_two,
+.box_three {
+  width: 124px;
+  height: 129px;
+}
+
+.box_one ul,
+.box_two ul,
+.box_three ul{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding-top: 20px;
+  font-size: 20px;
+}
+
+.footer_box a{
+  color: #fff;
+}
+
+
+.footer_box{
+  margin-top: 30px;
+}
+
+.footer_box  h4, ul{
+  font-size: 28px;
+}
+
 
 /* index1.html */
 .htr{
@@ -518,3 +568,198 @@ footer{
   margin-top: 96px;
   
 }
+
+@media(max-width:780px){
+  .container{
+    width: 100%;
+    max-width: 780px;
+    margin: auto;
+} 
+
+.her{
+  width: 780px;
+  height: 900px;
+}
+
+header{
+  width: 700px;
+  height: 37px;
+  padding: 20px 40px;
+}
+
+.hdr-tt h3{
+  width: 390px;
+  font-size: 45px;
+}
+
+.hdr-tt{
+  margin-top: 90px;
+  text-align: center;
+}
+.hdr-tt p{
+  margin-top: 1px;
+}
+
+.hdr-tt .button{
+  margin-top: 1px;
+}
+
+.hdr-ig{
+  width: 20px;
+  height: 20px;
+  margin-left: 1px;
+  margin-top: 270px;
+}
+.car{
+ width: 740px;
+ height: 1162px;
+}
+
+.card-text{
+  width: 370px;
+  height: 1162px;
+}
+
+.card-text h2{
+  width: 152px;
+  height: 138px;
+  font-size: 26px; 
+}
+
+.img-m{
+  width: 184px;
+  height: 141px;
+  /* margin-top: auto; */
+}
+
+.card-img{
+  width: 370px;
+}
+
+.card-img-m{
+  width: 280px;
+  height: 437px;
+
+}
+
+.m{
+  margin-top: 160px;
+}
+
+.m-1{
+  margin-top: 70px;
+}
+
+.card-img-m img{
+  margin-top: 1px;
+  margin-left: 15px;
+}
+
+.articles{
+  width: 354px;
+  height: 818px;
+}
+
+.article-text-img{
+  width: 654px;
+  height: 217px;
+  background-image: url(img/Mask\ Group.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  padding-left: 350px ;
+  margin-left: -150px;
+  font-size: 15px;
+  /* padding-right: 100px; */
+  margin-top: 66px;
+}
+.article-text-img h2{
+  margin-left: 20px;
+}
+
+.article-img-a{
+  width: 522px;
+  height: 417px;
+}
+
+.article-img-1{
+  width: 402px;
+  height: 317px;
+  margin-top: 96px;
+  margin-left: -150px;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding-left: 30px;
+  padding-top: 40px;
+  background-size: over;
+    background-repeat: no-repeat ;
+}
+
+.n2{
+  margin-left: 20px;
+}
+ 
+footer{
+  width: 780px;
+  height: 1149px;
+  margin-top: none;
+}
+.footer{
+  width: 780px;
+  height: 640px;
+}
+.foter-text{
+  width: 780px;
+  height: 256px;
+  display: grid;
+  padding-left: 120px;
+  grid-template-columns: repeat(4, 135px);
+  grid-template-rows: repeat(2, 77px);
+}
+
+
+
+.ftr{
+  width: 200px;
+}
+
+.ftr p{
+  display: none;
+}
+
+.afrianska-btn{
+  width: 780px;
+}
+
+.tn{
+  margin-left:1px;
+  margin-top: 150px;
+}
+
+.footer_box{
+  width: 770px;
+  margin-left: 1px;
+  padding: 0px 50px;
+  font-size: 15px;
+}
+
+.box_one,
+.box_two,
+.box_three {
+  width: 124px;
+  height: 129px;
+}
+
+.box_one ul,
+.box_two ul,
+.box_three ul{
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding-top: 20px;
+  font-size: 20px;
+}
+
+}
+
